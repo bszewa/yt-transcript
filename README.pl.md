@@ -61,6 +61,10 @@ Flathub (każda dystrybucja Linuksa), AUR (Arch), Fedora COPR, instalator `.exe`
 
 Aplikacja nie rozpoznaje mowy, tylko pobiera napisy udostępnione przez YouTube, korzystając z biblioteki [youtube-transcript-api](https://github.com/jdepoix/youtube-transcript-api).Projekt nie jest powiązany z YouTube ani Google.
 
+## Podziękowania
+
+Aplikacja powstała z pomocą [Claude](https://claude.ai) od Anthropic. Transkrypty są pobierane za pomocą biblioteki [youtube-transcript-api](https://github.com/jdepoix/youtube-transcript-api).
+
 ## Licencja
 
 [MIT](LICENSE) © bszewa
