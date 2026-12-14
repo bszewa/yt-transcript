@@ -111,15 +111,6 @@ YT Transcript doesn't do speech recognition. It downloads the subtitles YouTube 
 
 YouTube may temporarily block an IP address that sends many requests. Home connections rarely hit this limit; servers and cloud machines hit it much more often.
 
-## Roadmap
-
-- [ ] Flathub release
-- [ ] Playlists: fetch every video of a playlist at once
-- [ ] Search in history
-- [ ] More export formats: WebVTT, JSON, Markdown
-- [ ] Proxy settings for users affected by IP blocks
-- [ ] More interface translations
-
 ## Translating the interface
 
 All interface text lives in the `STRINGS` dictionary at the top of `yt_transcript.py`. To add a language, copy the `"en"` dictionary, translate the values and add the language to `UI_LANGUAGES`. Pull requests are welcome!
