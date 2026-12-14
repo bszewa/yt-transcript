@@ -63,7 +63,7 @@ Other distributions work too, as long as GTK 4, libadwaita 1.4+ and PyGObject ar
 ### Linux
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/yt-transcript.git
+git clone https://github.com/bszewa/yt-transcript.git
 cd yt-transcript
 ./install.sh
 ```
