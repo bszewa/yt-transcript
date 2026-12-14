@@ -123,6 +123,10 @@ Settings and history are stored only on your computer (`~/.config/yt-transcript`
 
 This project uses an unofficial library and is not affiliated with YouTube or Google. Please respect YouTube's Terms of Service and the rights of content creators.
 
+## Acknowledgements
+
+Built with help from [Claude](https://claude.ai) by Anthropic. Transcripts are fetched with [youtube-transcript-api](https://github.com/jdepoix/youtube-transcript-api).
+
 ## License
 
 [MIT](LICENSE) © bszewa
