@@ -39,7 +39,7 @@ Instalator dla Linuksa obsługuje Fedorę 39+, Ubuntu 24.04+, Debiana 13+, Arch 
 ### Linux
 
 ```bash
-git clone https://github.com/TWOJ_LOGIN/yt-transcript.git
+git clone https://github.com/bszewa/yt-transcript.git
 cd yt-transcript
 ./install.sh
 ```
